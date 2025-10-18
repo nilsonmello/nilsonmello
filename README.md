@@ -1,43 +1,16 @@
-## 👋 Hi there, I'm Nilson
+# 💫 About Me:
+Hey! I'm a Unity developer focused on creating 2D games that feel alive through movement, visual clarity, and polish.  <br>I love working close to the details — whether it’s refining a UI flow, writing gameplay logic, or crafting custom shaders to give scenes more personality.<br><br>I’ve built and experimented with systems for menus, animations, effects, and player feedback, always trying to balance performance with expressiveness.  <br>Currently improving my workflow around Unity’s architecture and reusable tools for faster iteration.<br>
 
-I'm a Unity developer passionate about creating interactive systems, card-based mechanics, and turn-based logic.  
-I enjoy building modular and reusable code in C#, exploring gameplay design, and prototyping innovative mechanics.  
-Currently, I'm focused on expanding my Tic Tac Toe-inspired card game project with deck-building and combo systems.
 
----
+## 🌐 Socials:
+[email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nilsonpmn@gmail.com) 
 
-## 🎮 Featured Project
-
-### 🔹 [Tic Tac Toe — Card Strategy Game](https://github.com/nilsonmello/TicTacToe)
-> A tactical twist on the classic game, combining card effects, energy cost, and strategic placement.  
-> ✦ Built with Unity and C#  
-> ✦ Modular card system (data + visual separation)  
-> ✦ Turn timer, board interaction, targeting system  
-> ✦ Visual effects using DOTween  
-> ✦ Combo mechanics and rarity-based draw system  
-> ✦ Deck building and temporary storage (side deck)
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=nilsonmello&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=nilsonmello&theme=shadow_blue&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=nilsonmello&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-
-## 🛠️ Tech Stack & Tools
-
-- 🎮 Unity (2D/3D)
-- 🧠 C# (Gameplay, turn systems, data logic)
-- ✨ DOTween (Animations & transitions)
-- 🗂️ ScriptableObjects (Modular data)
-- 🖱️ UI/UX Programming
-- 🧪 Rapid Prototyping
-- 🛠️ Unity Editor Tools (Custom layouts, debug tools)
-- 💾 Git & GitHub
-
----
-
-## 📫 Let's Connect
-
-- 💼 LinkedIn: [LinkedIn](https://www.linkedin.com/in/nilson-melo-100565291/)
-- 📨 Email: nilsonpmn@gmail.com
-- 🎮 Itch.Io: [Itch.io](https://nilson-neto.itch.io)
-
----
-
-![Nilson's GitHub stats](https://github-readme-stats.vercel.app/api?username=nilsonmello&show_icons=true&theme=tokyonight)
+[![](https://visitcount.itsvg.in/api?id=nilsonmello&icon=0&color=1)](https://visitcount.itsvg.in)
