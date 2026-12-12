@@ -2,6 +2,7 @@
 2D game developer focused on gameplay systems and technical design. I like to build the systems that make a game respond well, and understanding how players experience them.
 
 🔹 Projects
+
 MIKA: collaborative 2D platformer in Unity (C#). I worked on player movement, cutscenes and interaction systems as part of a team.
 
 Pixel Planet Generator: procedural pixel art planets and moons generated entirely by code, with 3D-style lighting and rotation on a 2D texture, seeded generation, and orbit trails (Unity, C#).
