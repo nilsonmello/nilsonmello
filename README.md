@@ -1,5 +1,10 @@
 # About Me:
-Hey! I'm a Unity developer focused on creating 2D games that feel alive through movement, visual clarity, and polish.  <br>I love working close to the details — whether it’s refining a UI flow, writing gameplay logic, or crafting custom shaders to give scenes more personality.<br><br>I’ve built and experimented with systems for menus, animations, effects, and player feedback, always trying to balance performance with expressiveness.  <br>Currently improving my workflow around Unity’s architecture and reusable tools for faster iteration.
+2D game developer focused on gameplay systems and technical design. I like to build the systems that make a game respond well, and understanding how players experience them.
+
+🔹 Projects
+MIKA: collaborative 2D platformer in Unity (C#). I worked on player movement, cutscenes and interaction systems as part of a team.
+
+Pixel Planet Generator: procedural pixel art planets and moons generated entirely by code, with 3D-style lighting and rotation on a 2D texture, seeded generation, and orbit trails (Unity, C#).
 
 
 ## Socials:
