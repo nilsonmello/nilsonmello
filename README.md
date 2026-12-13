@@ -3,10 +3,11 @@
 
 🔹 Projects
 
-MIKA: collaborative 2D platformer in Unity (C#). I worked on player movement, cutscenes and interaction systems as part of a team.
-
 Pixel Planet Generator: procedural pixel art planets and moons generated entirely by code, with 3D-style lighting and rotation on a 2D texture, seeded generation, and orbit trails (Unity, C#).
 
+Swallowed at Midnight: top-down 2D game where you flee from a procedural centipede. Its body is a chain of segments with IK-driven legs and antennas, controlled by a state machine (wander, chase, hide) that detects the player, including when they hide.
+
+Doom-style Roguelike (prototype): Doom-inspired 3D FPS with 2D sprites for hands, enemies and weapons, built around fast, fluid movement: running, sliding, wallrunning and double jump.
 
 ## Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nilsonpmn@gmail.com) 
