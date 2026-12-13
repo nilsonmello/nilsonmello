@@ -3,7 +3,7 @@
 
 🔹 Projects
 
-Pixel Planet Generator: procedural pixel art planets and moons generated entirely by code, with 3D-style lighting and rotation on a 2D texture, seeded generation, and orbit trails (Unity, C#).
+Catalogue: procedural pixel art planets and moons generated entirely by code, with 3D-style lighting and rotation on a 2D texture, seeded generation, and orbit trails (Unity, C#).
 
 Swallowed at Midnight: top-down 2D game where you flee from a procedural centipede. Its body is a chain of segments with IK-driven legs and antennas, controlled by a state machine (wander, chase, hide) that detects the player, including when they hide.
 
